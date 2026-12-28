@@ -262,8 +262,10 @@ footer { padding-block: 28px 40px; }
 footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: .82rem; }
 
 /* ---------- reveal ---------- */
-.js .rv { opacity: 0; transform: translateY(24px); }
-.js .rv.in { opacity: 1; transform: none; transition: opacity .8s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+/* scroll focus: whatever crosses the middle of the screen is sharp; blocks above and below fade, shrink, blur and tilt
+   away in depth (above leans back, below leans forward). Driven by script; the old fade-in reveal is off. */
+.js .rv { opacity: 1; transform: none; }
+.fx { transform-origin: 50% 50%; will-change: transform, opacity; backface-visibility: hidden; }
 
 /* =================================================================
    INTRO: launch a campaign
@@ -942,8 +944,40 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting && revealsOn) { io.unobserve(e.target); show(e.target); } });
   }, { threshold: .12 }) : null;
+  /* ---------- scroll focus ---------- */
+  var FX = [];
+  ['.hero .wrap > *', '.band .wrap', '.sec-h', '.goals', '.rep', '.car', '.marquee', '.contact', 'footer .wrap'].forEach(function (q) {
+    document.querySelectorAll(q).forEach(function (el) { el.classList.add('fx'); FX.push(el); });
+  });
+  var fxTick = false, blurOn = innerWidth > 640;
+  function ease(t) { return t * t * (3 - 2 * t); }
+  function focusFrame() {
+    fxTick = false;
+    var vh = innerHeight, y = scrollY, docH = document.documentElement.scrollHeight, top = vh / 2, bot = vh / 2;
+    /* the sharp zone is the middle line; at the very top it opens to the whole first screen and at the very
+       bottom to the whole last screen, then narrows back to the middle as you scroll away */
+    if (y < vh / 2) top -= (vh / 2 - y), bot += (vh / 2 - y);
+    var left = docH - (y + vh); if (left < vh / 2) top -= (vh / 2 - left), bot += (vh / 2 - left);
+    FX.forEach(function (el) {
+      var r = el.getBoundingClientRect(), d = 0, dir = 0;
+      if (r.bottom < top) { d = top - r.bottom; dir = -1; } else if (r.top > bot) { d = r.top - bot; dir = 1; }
+      var e = ease(Math.max(0, Math.min(1, 1 - d / (vh * .5)))), k = 1 - e;
+      el.style.opacity = (.12 + .88 * e).toFixed(3);
+      el.style.transform = k < .001 ? 'none' : 'perspective(1100px) translate3d(0,' + (dir * k * 42).toFixed(1) + 'px,0) rotateX(' + (-dir * k * 12).toFixed(2) + 'deg) scale(' + (.9 + .1 * e).toFixed(3) + ')';
+      el.style.filter = blurOn && k > .02 ? 'blur(' + (k * 5).toFixed(2) + 'px)' : 'none';
+    });
+  }
+  function queueFocus() { if (!fxTick) { fxTick = true; requestAnimationFrame(focusFrame); } }
+  function startFocus() {
+    if (reduce) return;
+    addEventListener('scroll', queueFocus, { passive: true });
+    addEventListener('resize', function () { blurOn = innerWidth > 640; queueFocus(); });
+    focusFrame();
+  }
+
   function startReveals() {
     if (revealsOn) return; revealsOn = true;
+    startFocus();
     document.querySelectorAll('.rv').forEach(function (el) {
       if (!io || el.getBoundingClientRect().top < innerHeight) show(el); else io.observe(el);
     });
