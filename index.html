@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>بورتفوليو أحمد بتاع إعلانات</title>
-<meta name="claude:search" content="بورتفوليو ميديا باير على فيسبوك وإنستجرام. يبدأ بمقدمة متحركة لإطلاق حملة مع زر تخطي، ثم كاروسيل تقرير الحملات بأسلوب Ads Manager والخدمات وطريقة الشغل وآراء العملاء. ألوان كحلي وأزرق وأحمر. Media buyer portfolio, marketing landing page.">
+<meta name="claude:search" content="بورتفوليو ميديا باير على فيسبوك وإنستجرام لكل أهداف الحملات الإعلانية. يبدأ بمقدمة متحركة لإطلاق حملة مع زر تخطي، ثم أهداف الحملات وكاروسيل تقرير الحملات بأسلوب Ads Manager والخدمات وطريقة الشغل وآراء العملاء. ألوان كحلي وأزرق وأحمر. Media buyer portfolio, marketing landing page.">
 
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="أحمد بتاع إعلانات: ميديا باير على فيسبوك وإنستجرام. 7,693 محادثة بمتوسط 0.11 دولار للمحادثة.">
+<meta name="description" content="أحمد بتاع إعلانات: ميديا باير على فيسبوك وإنستجرام لكل أهداف الحملات: مبيعات، رسايل، عملاء محتملين، زيارات ووعي بالبراند.">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -196,6 +196,15 @@ section.sec { padding-block: 96px 0; scroll-margin-top: 72px; }
 .dots i { width: 8px; height: 8px; border-radius: 99px; background: var(--line); transition: width .3s var(--ease), background .3s; }
 .dots i.on { width: 26px; background: var(--red); }
 
+/* ---------- goals ---------- */
+.goals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.goal { background: #fff; border-radius: 20px; padding: 18px; box-shadow: var(--shadow); display: grid; grid-template-columns: 44px 1fr; gap: 4px 12px; align-items: center; transition: transform .35s var(--spring), box-shadow .3s; }
+.goal:hover { transform: translateY(-4px); }
+.goal .ic { grid-row: span 2; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--blue-soft); color: var(--blue); }
+.goal:nth-child(4n+2) .ic, .goal:nth-child(4n+4) .ic { background: var(--red-soft); color: var(--red); }
+.goal b { font: 700 1rem var(--font-display); line-height: 1.3; }
+.goal small { font-size: .8rem; color: var(--muted); line-height: 1.5; }
+
 /* ---------- services ---------- */
 .services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .svc { background: #fff; border-radius: 22px; padding: 22px; box-shadow: var(--shadow); display: grid; gap: 10px; align-content: start; position: relative; overflow: hidden; transition: transform .4s var(--spring); }
@@ -348,6 +357,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   .kpi:nth-child(4) { border-inline-start: 0; }
   .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .slide { flex-basis: calc((100% - 16px) / 2); }
+  .goals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
   .steps::before { display: none; }
   .contact { grid-template-columns: 1fr; }
@@ -384,6 +394,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   .sec-h { margin-bottom: 22px; }
   .services { grid-template-columns: 1fr; gap: 12px; }
   .slide { flex-basis: 84%; }
+  .goals { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .goal { padding: 14px; grid-template-columns: 1fr; gap: 6px; align-content: start; }
+  .goal .ic { grid-row: auto; width: 40px; height: 40px; }
+  .goal b { font-size: .95rem; }
+  .goal small { font-size: .74rem; }
   .tbar { padding: 12px; }
   .tbar .tabs { width: 100%; }
   .tbar .tabs button { flex: 1; padding-inline: .4rem; font-size: .78rem; }
@@ -419,6 +434,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.3 18.4z"/><path d="M9.2 8.6c.2-.5.5-.6.8-.6h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5v.4c0 .4-.2.8-.6 1-.7.4-1.6.4-2.5 0-2.2-.9-3.9-2.6-4.8-4.8-.3-.9-.3-1.9 0-2.6z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
   <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.3"/><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></symbol>
+  <symbol id="i-click" viewBox="0 0 24 24"><path d="M9 3.5v3M3.5 9h3M5.2 5.2l2 2M12 10l8 3.2-3.4 1.4-1.4 3.4z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h2l8 4V5L7 9H5a1 1 0 0 0-1 1zM18 9.5a3.5 3.5 0 0 1 0 5M8 15l1 4.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M10.5 9.3v5.4l4.5-2.7z"/></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24"><rect x="7" y="2.8" width="10" height="18.4" rx="2.4"/><path d="M12 8v6M9.5 11.5 12 14l2.5-2.5M10.5 18h3"/></symbol>
   <symbol id="i-skip" viewBox="0 0 24 24"><path d="M17 6l-6 6 6 6M11 6l-6 6 6 6"/></symbol>
 </svg>
 
@@ -431,7 +453,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <div class="setup" id="setup">
       <div class="top"><b>حملة جديدة</b><span class="state" id="state">مسودة</span></div>
       <ul>
-        <li><span class="k">الهدف</span><span class="v">رسايل على واتساب وماسنجر</span><span class="ok"></span></li>
+        <li><span class="k">الهدف</span><span class="v">اللي يخدم البراند: مبيعات أو رسايل أو زيارات</span><span class="ok"></span></li>
         <li><span class="k">الجمهور</span><span class="v">مصر · من 22 لـ 45 سنة</span><span class="ok"></span></li>
         <li><span class="k">الميزانية</span><span class="v">يومية · مقسّمة على إعلانات</span><span class="ok"></span></li>
         <li><span class="k">الكريتيف</span><span class="v">3 نسخ للاختبار</span><span class="ok"></span></li>
@@ -447,8 +469,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
       <span class="lbl"><i></i>الحملة شغالة · نتايج 7 براندات</span>
       <div class="meters">
         <div class="meter"><b class="num" data-to="13">0</b><small>حملة اتنفذت</small></div>
-        <div class="meter"><b class="num" data-to="0.11" data-pre="$">0</b><small>متوسط تمن المحادثة</small></div>
-        <div class="meter"><b class="num" data-to="7693">0</b><small>محادثة لعملائي</small></div>
+        <div class="meter"><b class="num" data-to="0.11" data-pre="$">0</b><small>متوسط تمن النتيجة</small></div>
+        <div class="meter"><b class="num" data-to="7693">0</b><small>نتيجة لعملائي</small></div>
       </div>
     </div>
   </div>
@@ -457,7 +479,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <div class="hit" id="hit">
       <div class="board"><img src="logo.png" alt=""><span class="shock"></span><span class="arrow"></span></div>
       <h2>أحمد بتاع إعلانات</h2>
-      <p>كل إعلان ليه هدف، <span class="acc" style="color:var(--red-2)">والهدف رسايل</span></p>
+      <p>كل إعلان ليه هدف، <span class="acc" style="color:var(--red-2)">وأنا بوصّلك له</span></p>
     </div>
   </div>
 
@@ -470,6 +492,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   <div class="wrap">
     <a class="brand" href="#top"><span class="disc"><img src="logo.png" alt="لوجو أحمد بتاع إعلانات"></span><span><b>أحمد بتاع إعلانات</b><small>ميديا باير · فيسبوك وإنستجرام</small></span></a>
     <ul>
+      <li><a href="#goals">الأهداف</a></li>
       <li><a href="#results">النتايج</a></li>
       <li><a href="#services">الخدمات</a></li>
       <li><a href="#process">طريقة الشغل</a></li>
@@ -484,15 +507,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <div class="wrap">
       <div class="rv">
         <span class="eyebrow"><i></i>ميديا باير</span>
-        <h1 id="h1">بحوّل ميزانية إعلانك لـ <span class="acc">رسايل</span> من عملاء بجد</h1>
-        <p class="lead">بخطط وبطلق وبتابع حملات فيسبوك وإنستجرام لمراكز التجميل ومحلات الهدوم وقاعات المناسبات. وإنت عارف كل نتيجة جت بكام.</p>
+        <h1 id="h1">بحوّل ميزانية إعلانك لـ <span class="acc">نتايج</span> بجد</h1>
+        <p class="lead">بخطط وبطلق وبتابع حملات فيسبوك وإنستجرام بأي هدف يخدم البراند: مبيعات، رسايل، عملاء محتملين، زيارات للموقع أو وعي بالبراند. وإنت عارف كل نتيجة جت بكام.</p>
         <div class="ctas">
           <a class="btn red" href="https://wa.me/201099455601" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>كلمني واتساب</a>
           <a class="btn ghost" href="#results">شوف النتايج<svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="proof">
-          <div><b class="num">$0.11</b><small>متوسط تمن المحادثة</small></div>
-          <div><b class="num">7,693</b><small>محادثة لعملائي</small></div>
+          <div><b class="num">$0.11</b><small>متوسط تمن النتيجة</small></div>
+          <div><b class="num">7,693</b><small>نتيجة لعملائي</small></div>
           <div><b class="num">7</b><small>براندات</small></div>
         </div>
       </div>
@@ -501,11 +524,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
         <span class="ring"></span><span class="ring r2"></span>
         <div class="post">
           <div class="post-h"><span class="disc"><img src="logo.png" alt=""></span><span><b>أحمد بتاع إعلانات</b><small>ممول · منذ دقيقة</small></span></div>
-          <p class="copy">إعلانك يستاهل يوصل للي هيشتري. ابعت رسالة ونعمل خطة حملتك سوا.</p>
+          <p class="copy">إعلانك يستاهل يوصل للي هيشتري. قولّي هدفك ونعمل خطة حملتك سوا.</p>
           <div class="media"><span class="tgt"></span><span class="dart"></span><span class="cap">إعلانات ممولة</span></div>
-          <div class="bar"><span><small>واتساب</small><b>ابعت رسالة</b></span><span class="cta"><svg class="i" style="width:14px;height:14px"><use href="#i-msg"/></svg>إرسال رسالة</span></div>
+          <div class="bar"><span><small>إعلان ممول</small><b>حملتك الجاية</b></span><span class="cta"><svg class="i" style="width:14px;height:14px"><use href="#i-target"/></svg>اعرف أكتر</span></div>
         </div>
-        <div class="chip-f c1"><b class="num">$0.04</b><small>أقل تمن محادثة</small></div>
+        <div class="chip-f c1"><b class="num">$0.04</b><small>أقل تمن نتيجة</small></div>
         <div class="chip-f c2"><b class="num">13</b><small>حملة لـ 7 براندات</small></div>
         <div class="chip-f c3"><span class="tg"></span><span>الحملة شغالة</span></div>
       </div>
@@ -514,8 +537,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 
   <div class="band">
     <div class="wrap">
-      <div class="kpi rv"><b class="num" data-count="7693">7,693</b><small>محادثة اتفتحت مع عملاء</small></div>
-      <div class="kpi rv" style="--d:.06s"><b class="num">$<span data-count="0.11">0.11</span></b><small>متوسط تمن المحادثة</small></div>
+      <div class="kpi rv"><b class="num" data-count="7693">7,693</b><small>نتيجة لعملائي</small></div>
+      <div class="kpi rv" style="--d:.06s"><b class="num">$<span data-count="0.11">0.11</span></b><small>متوسط تمن النتيجة</small></div>
       <div class="kpi rv" style="--d:.12s"><b class="num">$<span data-count="878">878</span></b><small>ميزانية أدرتها</small></div>
       <div class="kpi rv" style="--d:.18s"><b class="num" data-count="13">13</b><small>حملة إعلانية</small></div>
       <div class="kpi rv" style="--d:.24s"><b class="num" data-count="7">7</b><small>براندات في 6 مجالات</small></div>
@@ -523,10 +546,16 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   </div>
 
   <div class="wrap">
+    <!-- goals -->
+    <section class="sec" id="goals" aria-labelledby="gl-h">
+      <div class="sec-h rv"><div><span class="kicker">أهداف الحملات</span><h2 id="gl-h">أي هدف إعلاني، بخطة مناسبة له</h2><p>باختار الهدف من Ads Manager على حسب اللي البراند محتاجه دلوقتي، مش هدف واحد لكل الناس.</p></div></div>
+      <div class="goals" id="goalsGrid"></div>
+    </section>
+
     <!-- results -->
     <section class="sec" id="results" aria-labelledby="res-h">
       <div class="sec-h rv">
-        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p>براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص.</p></div>
+        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p>براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص. الحملات اللي هنا كان هدفها رسايل، فالنتيجة فيها محادثة جديدة مع عميل.</p></div>
       </div>
       <div class="rep rv">
         <div class="tbar">
@@ -550,19 +579,19 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <section class="sec" id="services" aria-labelledby="svc-h">
       <div class="sec-h rv"><div><span class="kicker">الخدمات</span><h2 id="svc-h">بعمل إيه في حملتك</h2></div></div>
       <div class="services">
-        <article class="svc rv"><span class="ic"><svg class="i"><use href="#i-msg"/></svg></span><h3>حملات رسايل</h3><p>حملة هدفها إن العميل يبعتلك على واتساب أو ماسنجر، مع رسالة ترحيب جاهزة.</p><div class="tagrow"><span>واتساب</span><span>ماسنجر</span><span>إنستجرام</span></div></article>
+        <article class="svc rv"><span class="ic"><svg class="i"><use href="#i-target"/></svg></span><h3>تخطيط الحملة</h3><p>أختار الهدف اللي يخدم البراند، وأحدد الميزانية وأقسّمها على مراحل الحملة.</p><div class="tagrow"><span>الهدف</span><span>الميزانية</span><span>المراحل</span></div></article>
         <article class="svc rv" style="--d:.06s"><span class="ic"><svg class="i"><use href="#i-users"/></svg></span><h3>الاستهداف والجمهور</h3><p>أحدد المنطقة والسن والاهتمامات، وأقسّم الجمهور لو المنتج ليه أكتر من شريحة.</p><div class="tagrow"><span>مناطق</span><span>اهتمامات</span><span>شرايح</span></div></article>
         <article class="svc rv" style="--d:.12s"><span class="ic"><svg class="i"><use href="#i-ab"/></svg></span><h3>الكريتيف والاختبار</h3><p>أكتر من نسخة للإعلان، والميزانية بتتوزع عليهم عشان أعرف مين الأقوى.</p><div class="tagrow"><span>A/B</span><span>صور وفيديو</span><span>نسخ إعلانية</span></div></article>
-        <article class="svc rv" style="--d:.18s"><span class="ic"><svg class="i"><use href="#i-chart"/></svg></span><h3>المتابعة والتقارير</h3><p>أوقف الإعلان الضعيف وأزوّد الأقوى، وفي الآخر تقرير بكل محادثة جت بكام.</p><div class="tagrow"><span>تحسين يومي</span><span>تقرير بالأرقام</span></div></article>
+        <article class="svc rv" style="--d:.18s"><span class="ic"><svg class="i"><use href="#i-chart"/></svg></span><h3>المتابعة والتقارير</h3><p>أوقف الإعلان الضعيف وأزوّد الأقوى، وفي الآخر تقرير بكل نتيجة جت بكام.</p><div class="tagrow"><span>تحسين يومي</span><span>تقرير بالأرقام</span></div></article>
       </div>
     </section>
 
     <!-- process -->
     <section class="sec" id="process" aria-labelledby="pr-h">
-      <div class="sec-h rv"><div><span class="kicker">طريقة الشغل</span><h2 id="pr-h">4 خطوات من أول رسالة لحد التقرير</h2></div></div>
+      <div class="sec-h rv"><div><span class="kicker">طريقة الشغل</span><h2 id="pr-h">4 خطوات من أول مكالمة لحد التقرير</h2></div></div>
       <div class="steps">
-        <div class="step rv"><span class="n num">1</span><h3>أفهم البراند</h3><p>مين اللي بيشتري، بيدور على إيه، وإيه اللي يخليه يبعت رسالة.</p></div>
-        <div class="step rv" style="--d:.06s"><span class="n num">2</span><h3>أجهّز الحملة</h3><p>الجمهور والميزانية والكريتيف ورسالة الترحيب.</p></div>
+        <div class="step rv"><span class="n num">1</span><h3>أفهم البراند</h3><p>مين اللي بيشتري، بيدور على إيه، وإيه اللي يخليه يشتري.</p></div>
+        <div class="step rv" style="--d:.06s"><span class="n num">2</span><h3>أجهّز الحملة</h3><p>الهدف والجمهور والميزانية والكريتيف.</p></div>
         <div class="step rv" style="--d:.12s"><span class="n num">3</span><h3>أطلق وأختبر</h3><p>أكتر من إعلان شغالين مع بعض، وأشوف الأرقام يوم بيوم.</p></div>
         <div class="step rv" style="--d:.18s"><span class="n num">4</span><h3>أحسّن وأسلّم</h3><p>الميزانية تروح للأقوى، وتقرير في الآخر بالأرقام.</p></div>
       </div>
@@ -579,7 +608,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <section class="contact rv" id="contact" aria-labelledby="ct-h">
       <div>
         <h2 id="ct-h">عايز إعلانك <span class="acc">يصيب الهدف</span>؟</h2>
-        <p>ابعتلي البراند والميزانية، وأرجعلك بخطة حملة وتوقع مبدئي لتمن المحادثة.</p>
+        <p>ابعتلي البراند والميزانية، وأرجعلك بخطة حملة تناسب هدفك وتوقع مبدئي لتمن النتيجة.</p>
         <div class="row">
           <a class="btn white" href="https://wa.me/201099455601" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>كلمني واتساب</a>
           <span class="phone-box"><span class="ph num" id="phone">01099455601</span><button type="button" id="copy">انسخ</button></span>
@@ -618,6 +647,21 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     { who: 'Abdelrahman Yasser', av: 'A', en: true, text: 'بالتوفيق يا هندسه نتايج محترمة جدًا وأمانه مفيش احسن من كده' },
     { who: 'Jo CJ', av: 'J', en: true, text: 'مجرب و موثوق منه جدا ما شاء الله عليه' }
   ];
+
+  /* ---------- campaign objectives ---------- */
+  var GOALS = [
+    ['i-cart', 'المبيعات', 'حملات تحويل لمتجرك أو الكتالوج'],
+    ['i-msg', 'الرسايل', 'واتساب وماسنجر ودايركت إنستجرام'],
+    ['i-form', 'العملاء المحتملين', 'فورم بيانات جوه فيسبوك أو على موقعك'],
+    ['i-click', 'زيارات الموقع', 'ناس مهتمة تدخل صفحة المنتج'],
+    ['i-heart', 'التفاعل', 'لايكات وكومنتات وشير على البوست'],
+    ['i-mega', 'الوعي والوصول', 'البراند يوصل لأكبر عدد في منطقتك'],
+    ['i-play', 'مشاهدات الفيديو', 'الريلز والفيديو يوصلوا للجمهور الصح'],
+    ['i-app', 'تحميل التطبيق', 'تحميلات وتفعيل للتطبيق']
+  ];
+  document.getElementById('goalsGrid').innerHTML = GOALS.map(function (g, i) {
+    return '<div class="goal rv" style="--d:' + (i % 4 * .05) + 's"><span class="ic"><svg class="i"><use href="#' + g[0] + '"/></svg></span><b>' + g[1] + '</b><small>' + g[2] + '</small></div>';
+  }).join('');
 
   /* ---------- campaign report carousel ---------- */
   var mode = 'c', maxCpr = Math.max.apply(null, ROWS.map(function (r) { return r.cpr; }));
@@ -776,7 +820,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
       var to = +el.dataset.to, dec = (el.dataset.to.split('.')[1] || '').length, pre = el.dataset.pre || '', s = performance.now() + i * 150, dur = 1700;
       (function step(t) { var q = Math.max(0, Math.min(1, (t - s) / dur)), e = 1 - Math.pow(1 - q, 4); el.textContent = pre + n(to * e, dec); if (q < 1 && !ended) requestAnimationFrame(step); })(performance.now());
     });
-    var box = document.getElementById('notifs'), texts = ['رسالة جديدة', 'عميل بيسأل عن السعر', 'رسالة جديدة', 'حد عايز يحجز', 'رسالة جديدة', 'استفسار جديد', 'رسالة جديدة', 'عميل بيسأل عن العنوان'];
+    var box = document.getElementById('notifs'), texts = ['طلب شراء جديد', 'رسالة جديدة', 'زيارة لصفحة المنتج', 'عميل محتمل جديد', 'إضافة للسلة', 'حجز جديد', 'تفاعل على الإعلان', 'تحميل للتطبيق'];
     texts.forEach(function (tx, i) {
       later(250 + i * 220, function () {
         var el = document.createElement('div'), left = i % 2 === 0;
