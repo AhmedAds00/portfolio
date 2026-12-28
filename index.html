@@ -185,6 +185,8 @@ section.sec { padding-block: 96px 0; scroll-margin-top: 72px; }
 .cprbar { height: 6px; border-radius: 99px; background: var(--blue-soft); position: relative; overflow: hidden; }
 .cprbar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--blue); border-radius: 99px; }
 .cprbar.good::after { background: var(--red); }
+.slide .reach { font-size: .74rem; background: var(--blue-soft); color: var(--blue); border-radius: 10px; padding: .35rem .6rem; line-height: 1.5; }
+.slide .reach b { font-weight: 700; }
 .slide .cap { font-size: .74rem; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
 .slide.total { background: var(--navy); color: #fff; border-color: var(--navy); }
 .slide.total .res { background: rgba(255,255,255,.08); }
@@ -618,11 +620,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   <div class="scene hide" id="sc2">
     <div class="notifs" id="notifs"></div>
     <div class="live">
-      <span class="lbl"><i></i>الحملة شغالة · نتايج 7 براندات</span>
+      <span class="lbl"><i></i>الحملة شغالة · نتايج 11 براند</span>
       <div class="meters">
-        <div class="meter"><b class="num" data-to="13">0</b><small>حملة اتنفذت</small></div>
-        <div class="meter"><b class="num" data-to="0.11" data-pre="$">0</b><small>متوسط تمن النتيجة</small></div>
-        <div class="meter"><b class="num" data-to="7693">0</b><small>نتيجة لعملائي</small></div>
+        <div class="meter"><b class="num" data-to="19">0</b><small>حملة اتنفذت</small></div>
+        <div class="meter"><b class="num" data-to="0.12" data-pre="$">0</b><small>متوسط تمن النتيجة</small></div>
+        <div class="meter"><b class="num" data-to="8736">0</b><small>نتيجة لعملائي</small></div>
       </div>
     </div>
   </div>
@@ -666,9 +668,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <a class="btn ghost" href="#results">شوف النتايج<svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="proof">
-          <div><b class="num">$0.11</b><small>متوسط تمن النتيجة</small></div>
-          <div><b class="num">7,693</b><small>نتيجة لعملائي</small></div>
-          <div><b class="num">7</b><small>براندات</small></div>
+          <div><b class="num">$0.12</b><small>متوسط تمن النتيجة</small></div>
+          <div><b class="num">8,736</b><small>نتيجة لعملائي</small></div>
+          <div><b class="num">11</b><small>براند</small></div>
         </div>
       </div>
 
@@ -680,8 +682,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <div class="media"><span class="tgt"></span><span class="dart"></span><span class="cap">إعلانات ممولة</span></div>
           <div class="bar"><span><small>إعلان ممول</small><b>حملتك الجاية</b></span><span class="cta"><svg class="i" style="width:14px;height:14px"><use href="#i-target"/></svg>اعرف أكتر</span></div>
         </div>
-        <div class="chip-f c1"><b class="num">$0.04</b><small>أقل تمن نتيجة</small></div>
-        <div class="chip-f c2"><b class="num">13</b><small>حملة لـ 7 براندات</small></div>
+        <div class="chip-f c1"><b class="num">$0.03</b><small>أقل تمن نتيجة</small></div>
+        <div class="chip-f c2"><b class="num">19</b><small>حملة لـ 11 براند</small></div>
         <div class="chip-f c3"><span class="tg"></span><span>الحملة شغالة</span></div>
       </div>
     </div>
@@ -689,11 +691,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 
   <div class="band">
     <div class="wrap">
-      <div class="kpi rv"><b class="num" data-count="7693">7,693</b><small>نتيجة لعملائي</small></div>
-      <div class="kpi rv" style="--d:.06s"><b class="num">$<span data-count="0.11">0.11</span></b><small>متوسط تمن النتيجة</small></div>
-      <div class="kpi rv" style="--d:.12s"><b class="num">$<span data-count="878">878</span></b><small>ميزانية أدرتها</small></div>
-      <div class="kpi rv" style="--d:.18s"><b class="num" data-count="13">13</b><small>حملة إعلانية</small></div>
-      <div class="kpi rv" style="--d:.24s"><b class="num" data-count="7">7</b><small>براندات في 6 مجالات</small></div>
+      <div class="kpi rv"><b class="num" data-count="8736">8,736</b><small>نتيجة لعملائي</small></div>
+      <div class="kpi rv" style="--d:.06s"><b class="num">$<span data-count="0.12">0.12</span></b><small>متوسط تمن النتيجة</small></div>
+      <div class="kpi rv" style="--d:.12s"><b class="num">$<span data-count="1033">1,033</span></b><small>ميزانية أدرتها</small></div>
+      <div class="kpi rv" style="--d:.18s"><b class="num" data-count="19">19</b><small>حملة إعلانية</small></div>
+      <div class="kpi rv" style="--d:.24s"><b class="num" data-count="11">11</b><small>براند في مجالات مختلفة</small></div>
     </div>
   </div>
 
@@ -707,7 +709,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <!-- results -->
     <section class="sec" id="results" aria-labelledby="res-h">
       <div class="sec-h rv">
-        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p><span class="hide-sm">براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص. </span>الحملات اللي هنا كان هدفها رسايل، فالنتيجة فيها محادثة جديدة مع عميل.</p></div>
+        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p><span class="hide-sm">براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص. </span>أغلب الحملات هنا هدفها رسايل، فالنتيجة فيها محادثة جديدة مع عميل، وفيها كمان حملة وعي لـ <span class="en">Glow Park</span>.</p></div>
       </div>
       <div class="rep rv">
         <div class="tbar">
@@ -717,7 +719,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
             <button type="button" aria-pressed="false" data-s="cheap">أقل من 10 سنت</button>
           </div>
           <div class="arrows">
-            <span class="count num" id="repCount">1 / 8</span>
+            <span class="count num" id="repCount">1 / 12</span>
             <button type="button" class="arw" id="repPrev" aria-label="الكارت اللي قبله"><svg class="i"><use href="#i-next"/></svg></button>
             <button type="button" class="arw" id="repNext" aria-label="الكارت اللي بعده"><svg class="i"><use href="#i-arrow"/></svg></button>
           </div>
@@ -788,14 +790,19 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   function esc(t) { var e = document.createElement('span'); e.textContent = t; return e.innerHTML; }
 
   /* ---------- data: Meta Ads results per brand (Farawla includes the Oct–Nov 2026 campaign) ---------- */
+  /* results per brand, same data as the main site (Farawla: 3 campaigns incl. Dec; Glow Park also ran an awareness campaign) */
   var ROWS = [
-    { name: 'Farawla Beauty Center', mono: 'F', sector: 'مركز تجميل', k: 2, c: 2974, s: 118.84 },
+    { name: 'Farawla Beauty Center', mono: 'F', sector: 'مركز تجميل', k: 3, c: 3284, s: 164.38 },
     { name: 'Alsaeed', mono: 'A', sector: 'ألوميتال', k: 1, c: 1500, s: 300 },
     { name: 'Almona Water Filters', mono: 'A', sector: 'فلاتر مياه', k: 1, c: 983, s: 235.92 },
     { name: 'YoYo Brands', mono: 'Y', sector: 'فاشون حريمي', k: 2, c: 763, s: 47 },
     { name: 'Aseo Oil', mono: 'A', sector: 'زيوت', k: 3, c: 676, s: 83.7 },
     { name: 'Rotana', mono: 'R', sector: 'قاعة مناسبات', k: 3, c: 639, s: 62.73 },
-    { name: 'Fresh Food', mono: 'F', sector: 'أكل', k: 1, c: 158, s: 29.8 }
+    { name: 'Pretty Woman', mono: 'P', sector: 'هوديز بناتي', k: 1, c: 259, s: 14.99 },
+    { name: 'Glow Park', mono: 'G', sector: 'منطقة ألعاب أطفال', k: 2, c: 170, s: 55.74, reach: { r: 96200, s: 14.77 } },
+    { name: 'Forma Fit', mono: 'F', sector: 'ملابس رياضية', k: 1, c: 160, s: 20 },
+    { name: 'Fresh Food', mono: 'F', sector: 'أكل', k: 1, c: 158, s: 29.8 },
+    { name: 'Girls for Girls', mono: 'G', sector: 'بيجامات بناتي وحريمي', k: 1, c: 144, s: 4.33 }
   ];
   ROWS.forEach(function (r) { r.cpr = r.s / r.c; });
   var REVIEWS = [
@@ -833,14 +840,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     var good = r.cpr < 0.10;
     return '<article class="slide"><div class="cell-b"><span class="mono en">' + r.mono + '</span><span><b class="en">' + esc(r.name) + '</b><small>' + esc(r.sector) + '</small></span><span class="tg" title="حملة"></span></div>' +
       '<div class="res">' + (good ? '<span class="gp">أقل من 10 سنت</span>' : '') + '<b class="num">' + n(r.c) + '</b><small>نتيجة (محادثة جديدة مع عميل)</small></div>' +
-      '<div class="row3"><div class="' + (good ? 'good' : '') + '"><b class="num">$' + n(r.cpr, 2) + '</b><small>تمن النتيجة</small></div><div><b class="num">$' + n(r.s, 2) + '</b><small>المصروف</small></div><div><b class="num">' + r.k + '</b><small>' + (r.k === 1 ? 'حملة' : 'حملات') + '</small></div></div>' +
+      '<div class="row3"><div class="' + (good ? 'good' : '') + '"><b class="num">$' + n(r.cpr, 2) + '</b><small>تمن النتيجة</small></div><div><b class="num">$' + n(r.s + (r.reach ? r.reach.s : 0), 2) + '</b><small>المصروف</small></div><div><b class="num">' + r.k + '</b><small>' + (r.k === 1 ? 'حملة' : 'حملات') + '</small></div></div>' +
+      (r.reach ? '<span class="reach">+ حملة وعي وصلت لـ <b class="num">' + n(r.reach.r) + '</b> شخص بـ <b class="num">$' + n(r.reach.s, 2) + '</b></span>' : '') +
       '<span class="cprbar' + (good ? ' good' : '') + '" style="--w:' + Math.round(r.cpr / maxCpr * 100) + '%"></span><span class="cap"><span>تمن النتيجة مقارنة بأغلى براند</span><span class="num">$' + n(maxCpr, 2) + '</span></span></article>';
   }
   function drawRep() {
     track.innerHTML = list().map(slideHtml).join('') +
-      '<article class="slide total"><div class="cell-b"><span class="mono"><img src="logo.png" alt=""></span><span><b>الإجمالي</b><small>7 براندات · 13 حملة</small></span></div>' +
-      '<div class="res"><b class="num">7,693</b><small>نتيجة لكل العملاء</small></div>' +
-      '<div class="row3"><div><b class="num">$0.11</b><small>متوسط تمن النتيجة</small></div><div><b class="num">$878</b><small>المصروف</small></div><div><b class="num">$0.04</b><small>أقل تمن نتيجة</small></div></div></article>';
+      '<article class="slide total"><div class="cell-b"><span class="mono"><img src="logo.png" alt=""></span><span><b>الإجمالي</b><small>11 براند · 19 حملة</small></span></div>' +
+      '<div class="res"><b class="num">8,736</b><small>نتيجة لكل العملاء</small></div>' +
+      '<div class="row3"><div><b class="num">$0.12</b><small>متوسط تمن النتيجة</small></div><div><b class="num">$1,033</b><small>المصروف</small></div><div><b class="num">$0.03</b><small>أقل تمن نتيجة</small></div></div></article>';
     dotsBox.innerHTML = Array.prototype.map.call(track.children, function () { return '<i></i>'; }).join('');
     track.scrollTo({ left: 0 });
     syncRep();
