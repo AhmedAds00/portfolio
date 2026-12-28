@@ -415,6 +415,116 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   .meter { padding: 12px; }
   .hit .board { width: 140px; height: 140px; }
 }
+/* ---------- phone: compact pass (smaller type, tighter sections, lighter carousels) ---------- */
+@media (max-width: 640px) {
+  body { font-size: 14.5px; line-height: 1.65; }
+  .nav .wrap { height: 56px; }
+  .brand .disc { width: 36px; height: 36px; }
+  .brand .disc img { width: 20px; }
+  .brand b { font-size: .92rem; }
+  /* hero */
+  .hero { padding-block: 18px 26px; }
+  .hero .wrap { gap: 6px; }
+  .eyebrow { font-size: .74rem; padding: .2rem .7rem; }
+  .hero h1 { font-size: 1.75rem; line-height: 1.35; margin-top: 10px; }
+  .hero .lead { font-size: .9rem; margin-top: 8px; line-height: 1.7; }
+  .hero .ctas { margin-top: 16px; gap: 8px; flex-wrap: nowrap; }
+  .hero .ctas .btn { flex: 1 1 0; padding: .7rem .6rem; font-size: .86rem; }
+  .proof { margin-top: 16px; gap: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .proof div + div { padding-inline-start: 12px; }
+  .proof b { font-size: 1.15rem; }
+  .proof small { font-size: .7rem; }
+  .stage { min-height: 290px; margin-top: 6px; }
+  .stage .ring { width: 260px; height: 260px; }
+  .stage .ring.r2 { display: none; }
+  .post { width: 196px; border-radius: 16px; }
+  .post-h { padding: 8px 10px; gap: 8px; }
+  .post-h .disc { width: 28px; height: 28px; }
+  .post-h .disc img { width: 15px; }
+  .post-h b { font-size: .74rem; }
+  .post-h small { font-size: .62rem; }
+  .post p.copy { display: none; }
+  .post .media .cap { font-size: .8rem; bottom: 8px; }
+  .post .bar { padding: 8px 10px; }
+  .post .bar small { font-size: .6rem; }
+  .post .bar b { font-size: .7rem; }
+  .post .bar span.cta { font-size: .66rem; padding: .3rem .55rem; }
+  .chip-f { padding: 6px 9px; border-radius: 12px; }
+  .chip-f b { font-size: .92rem; }
+  .chip-f small { font-size: .62rem; }
+  .chip-f.c1 { top: 4%; inset-inline-end: 2%; }
+  .chip-f.c2 { bottom: 12%; inset-inline-start: 2%; }
+  .chip-f.c3 { display: none; }
+  /* KPI band: three small columns, the headline figure on its own row */
+  .band .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 16px; row-gap: 12px; }
+  .kpi { padding-inline: 10px; }
+  .kpi b { font-size: 1.3rem; }
+  .kpi small { font-size: .7rem; }
+  /* sections */
+  section.sec { padding-block: 40px 0; scroll-margin-top: 60px; }
+  .sec-h { margin-bottom: 14px; gap: 8px; }
+  .kicker { font-size: .74rem; }
+  .sec-h h2 { font-size: 1.3rem; margin-top: 4px; }
+  .sec-h p { font-size: .84rem; margin-top: 4px; line-height: 1.6; }
+  /* goals: icon + name only */
+  .goals { gap: 8px; }
+  .goal { padding: 10px; grid-template-columns: 30px 1fr; gap: 8px; align-items: center; border-radius: 14px; }
+  .goal .ic { width: 30px; height: 30px; border-radius: 9px; }
+  .goal .ic svg.i { width: 16px; height: 16px; }
+  .goal b { font-size: .82rem; }
+  .goal small { display: none; }
+  /* report carousel */
+  .rep { border-radius: 18px; padding-bottom: 12px; }
+  .tbar { padding: 10px; gap: 8px; }
+  .tbar .tabs button { min-height: 32px; font-size: .74rem; }
+  .arrows .count, .car-bar .count { font-size: .74rem; }
+  .arw { width: 38px; height: 38px; }
+  .arw svg.i { width: 17px; height: 17px; }
+  .track { padding: 10px; scroll-padding-inline: 10px; gap: 10px; }
+  .slide { flex-basis: 80%; padding: 12px; gap: 10px; border-radius: 16px; }
+  .mono { width: 36px; height: 36px; border-radius: 11px; font-size: .95rem; }
+  .cell-b b { font-size: .88rem; }
+  .cell-b small { font-size: .7rem; }
+  .slide .res { padding: 10px; border-radius: 12px; }
+  .slide .res b { font-size: 1.6rem; }
+  .slide .res small { font-size: .7rem; }
+  .slide .row3 b { font-size: .9rem; }
+  .slide .row3 small { font-size: .64rem; }
+  .slide .cap { display: none; }
+  .dots i { width: 6px; height: 6px; }
+  .dots i.on { width: 18px; }
+  /* services + process carousels */
+  .car-bar { margin-bottom: 2px; }
+  .track.cards { padding: 6px 2px 14px; gap: 10px; }
+  .track.cards > * { flex-basis: 78%; }
+  .svc { padding: 14px; gap: 6px; border-radius: 16px; }
+  .svc .ic { width: 38px; height: 38px; border-radius: 11px; }
+  .svc h3 { font-size: .98rem; }
+  .svc p { font-size: .8rem; line-height: 1.6; }
+  .svc .tagrow { display: none; }
+  .step { padding: 14px; grid-template-columns: 40px 1fr; border-radius: 16px; }
+  .step .n { width: 40px; height: 40px; font-size: 1rem; }
+  .step h3 { font-size: .98rem; margin-top: 8px; }
+  .step p { font-size: .8rem; line-height: 1.6; }
+  /* reviews */
+  .mtrack { gap: 10px; padding-block: 4px 12px; }
+  .rev { width: 230px; padding: 12px; gap: 8px; border-radius: 16px; }
+  .rev q { font-size: .82rem; line-height: 1.6; }
+  .rev .av { width: 28px; height: 28px; font-size: .75rem; }
+  .rev .who b { font-size: .78rem; }
+  .stars { font-size: .68rem; }
+  /* contact + footer */
+  .contact { margin-top: 40px; padding: 20px; gap: 14px; border-radius: 20px; }
+  .contact h2 { font-size: 1.35rem; }
+  .contact p { font-size: .86rem; margin-top: 6px; }
+  .contact .row { margin-top: 14px; gap: 8px; }
+  .contact .row .btn { padding: .7rem; }
+  .phone-box { width: 100%; justify-content: space-between; }
+  .phone-box .ph { font-size: 1.05rem; }
+  footer { padding-block: 18px 24px; }
+  footer .wrap { font-size: .72rem; gap: 4px; flex-direction: column; }
+  .hide-sm { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .rv { opacity: 1; transform: none; }
@@ -555,7 +665,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
     <!-- results -->
     <section class="sec" id="results" aria-labelledby="res-h">
       <div class="sec-h rv">
-        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p>براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص. الحملات اللي هنا كان هدفها رسايل، فالنتيجة فيها محادثة جديدة مع عميل.</p></div>
+        <div><span class="kicker">النتايج</span><h2 id="res-h">تقرير الحملات زي ما بيطلع من Ads Manager</h2><p><span class="hide-sm">براند في كل كارت. اسحب أو استخدم الأسهم، ورتّب بالأكتر نتايج أو الأرخص. </span>الحملات اللي هنا كان هدفها رسايل، فالنتيجة فيها محادثة جديدة مع عميل.</p></div>
       </div>
       <div class="rep rv">
         <div class="tbar">
